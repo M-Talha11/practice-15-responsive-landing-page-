@@ -2,8 +2,121 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 html,body{
     height: 100%;
     width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+.left{
+    height: 100%;
+    width: 40%;
+    padding: 30px 60px;
+    position: relative;
+}
+.left nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navright{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.navright a{
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+.left nav> i{
+    font-size: 30px;
+    opacity: 0.4;
+    cursor: pointer;
+}
+.twitter i{
+
+    font-size: 30px;
+    color: rgb(49, 122, 211);
+     cursor: pointer;
+}
+.left-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.left-text h1{
+
+    font-size: 90px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.left-text p{
+    font-size: 16px;
+    font-weight: 500;
+    opacity: 0.5;
+     margin-bottom: 25px;
+    word-spacing: 2px;
+}
+.left-text h4{
+    font-size: 20px;
+    border-bottom: 1px solid black;
+    width: fit-content;
+    padding-bottom: 8px;
+    cursor: pointer;
+}
+.right{
+    height: 100%;
+    width: 60%;
+    background-color: yellow;
+}
+.top{
+    height: 50%;
+    width: 100%;
+    background-color: purple;
+    display: flex;
+}
+.top-left{
+    width: 50%;
+    height: 100%;
+    background-color: brown;
+    background-image: url(https://images.unsplash.com/photo-1590733122896-8fafc885d3b3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDJ8fGtla3R1c3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600);
+    background-position: center;
+    background-size: cover;
+}
+.top-right{
+     width: 50%;
+    height: 100%;
+    background-color: rgb(42, 165, 56);
+    background-image: url(https://images.unsplash.com/photo-1586788224331-947f68671cf1?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjZ8fG9yYW5nZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600);
+     background-position: bottom;
+     background-size: cover;
+}
+.bottom{
+    height: 50%;
+    width: 100%;
+   background-image: url(https://images.unsplash.com/photo-1583496715110-7d7a3d12034e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTM2fHxvcmFuZ2V8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600);
+   background-position: center;
+   background-size: cover;
+}
+@media(max-width:500px){
+    main{
+        flex-direction: column;
+    }
+
+    main>.left{
+        width: 100%;
+        padding: 20px 30px;
+    }
+
+    main>.right{
+        width: 100%;
+    }
 }
